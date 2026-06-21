@@ -3,22 +3,21 @@ import heroImage from "../assets/images/hero-bikini.jpg";
 function Hero() {
   return (
     <section className="hero">
-      <img src={heroImage} alt="Woman wearing Brazilian bikini at the beach" />
+      <img src={heroImage} alt="Mulher usando biquíni na praia" />
 
       <div className="hero-overlay"></div>
 
       <div className="hero-content">
-        <p className="brand-small">LITORAL</p>
-        <span className="brand-luxe">LUXE</span>
+        <p className="brand-small">MODA PRAIA</p>
+        <span className="brand-luxe">BRASIL</span>
 
         <h2>
-          Brazilian bikinis made to <br />
-          celebrate confidence and <br />
-          summer
+          Biquínis brasileiros feitos para <br />
+          celebrar confiança, beleza e verão
         </h2>
 
         <a className="hero-button" href="#">
-          SHOP VIA WHATSAPP
+          COMPRAR PELO WHATSAPP
         </a>
       </div>
     </section>

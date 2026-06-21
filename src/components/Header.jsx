@@ -1,17 +1,17 @@
 function Header() {
   return (
     <header className="header">
-      <h1 className="logo">LITORAL DA PRAIA</h1>
+      <h1 className="logo">MODA PRAIA</h1>
 
       <nav className="nav">
-        <a href="#">COLLECTIONS</a>
-        <a href="#">OUR STORY</a>
-        <a href="#">QUALITY</a>
-        <a href="#">REVIEWS</a>
+        <a href="#">COLEÇÕES</a>
+        <a href="#">NOSSA HISTÓRIA</a>
+        <a href="#">QUALIDADE</a>
+        <a href="#">AVALIAÇÕES</a>
       </nav>
 
       <a className="header-button" href="#">
-        SHOP NOW
+        COMPRAR AGORA
       </a>
     </header>
   );
